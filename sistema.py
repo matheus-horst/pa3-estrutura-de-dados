@@ -35,7 +35,7 @@ while True:
             elif opcao_pedido == 3:
                 break
             else:
-                print("Opção inválida.")
+                print("Opção inválida!")
 
     elif opcao == 3:
         while True:
