@@ -5,7 +5,7 @@ from lib.validacoes import ler_int, ler_float, ler_texto, ler_tipo_produto
 def nome_tipo(tipo):
     if str(tipo) == "1":
         return "Bebida"
-    return "Lanche"
+    return "Comida"
 
 
 def buscar_produto(id_produto):

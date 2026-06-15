@@ -66,4 +66,4 @@ def faturamento_por_tipo():
             total_lanche += float(pedido["valor_total"])
 
     print(f"Bebida: R$ {total_bebida:.2f}")
-    print(f"Lanche: R$ {total_lanche:.2f}")
+    print(f"Comida: R$ {total_lanche:.2f}")
